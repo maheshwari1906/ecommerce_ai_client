@@ -1,0 +1,32 @@
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #1e1e2f, #121212);
+}
+
+.signup-form {
+  background: #222;
+  padding: 30px;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  color: white;
+}
+
+.signup-form input {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+.signup-form button {
+  padding: 10px;
+  background: #ff4d4d;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
